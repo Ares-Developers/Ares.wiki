@@ -1,4 +1,4 @@
-# Background
+# Adding LaunchBase Metadata to your Branch
 In order for LaunchBase to automatically offer your branch for download and to properly notice when updates are available, your branch needs to provide metadata about itself.
 
 # How-to
