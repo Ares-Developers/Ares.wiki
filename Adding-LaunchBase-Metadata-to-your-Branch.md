@@ -11,20 +11,25 @@ BranchRevision=
 TargetVersion=
 Stable=
 ReadyForTesting=
-URL=
 ```
 ### `[branch]`
 This stays as displayed.
+
 ### `Name=`
 This is the name of your branch.
+
 ### `Description=`
 A description of what this branch contains, especially differences to master/stable.
+
 ### `BranchRevision=`
 Simple integer. Increase this number whenever you'd like LaunchBase to offer an update of your branch.
+
 ### `TargetVersion=`
 The Ares version this feature is planned to end up in.
+
 ### `Stable=`
 `yes` or `no`; whether this branch is stable. This should _never_ be `yes` for feature- or other implementation branches. This is a special case for backport and series branches.
+
 ### `ReadyForTesting=`
 `yes` or `no`; whether this branch is ready for testing.
 
