@@ -1,0 +1,18 @@
+# Add the bounty logic.
+This specification was automatically generated from a feature request imported into Ares's LaunchPad bugtracker.
+If you are interested in fleshing out this feature, please update this page.
+
+## Original Request
+Receive credits for killing enemy units.
+
+## Specification details
+### Goals
+* This needs to be filled by a supporter/drafter of this specification.
+
+### Suggestions / Notes
+* This needs to be filled by a supporter/drafter of this specification.
+
+## See also
+* [Original request](http://bugs.renegadeprojects.com/view.php?id=1523) by pd/pdmail
+* [Imported request at LaunchPad](https://bugs.launchpad.net/ares/+bug/add-the-bounty-logic)
+* [Blueprint meta-data at LaunchPad](https://blueprints.launchpad.net/ares/+spec/add-the-bounty-logic)
