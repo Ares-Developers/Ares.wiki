@@ -1,5 +1,5 @@
 # Comparison with other YR Hacks and Patches
-This page can be used to list and explain the differences between Ares and other YR hacks and patches. Ares's own bugfix- and feature-lists are are present in the manual, so this page should focus on instances where the same fundamental feature differs between two patches, or features present in other patches that Ares does not contain yet.
+This page can be used to list and explain the differences between Ares and other YR hacks and patches. Ares's own bugfix- and feature-lists are present in the manual, so this page should focus on instances where the same fundamental feature differs between two patches, or features present in other patches that Ares does not contain yet.
 
 ## NPatch
 ### Differences in similar Features
