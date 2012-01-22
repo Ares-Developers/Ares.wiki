@@ -15,10 +15,12 @@ No new tags necessary, just adding a new value for the SW.AITargeting= flag.
 
 ## Specification details
 ### Goals
-* This needs to be filled by a supporter/drafter of this specification.
+* 'random' is added to the enumeration as a value for the SW.AITargeting= flag
+* The AI fires the super weapon at a random cell, no exceptions.
+* With SW.AutoFire=yes and SW.AITargeting=random, the super weapon fires on its own at a random cell.
 
 ### Suggestions / Notes
-* This needs to be filled by a supporter/drafter of this specification.
+* Examples of usage: "Gambling" super weapons, super weapons prone to misfires, natural storms
 
 ## See also
 * [Original request](http://bugs.renegadeprojects.com/view.php?id=1712) by Drogan/drogan
