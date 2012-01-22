@@ -15,10 +15,13 @@ If this is impossible, then the worst-case scenario would be to use the deployin
 
 ## Specification details
 ### Goals
-* This needs to be filled by a supporter/drafter of this specification.
+* Get the PsychicDetectionRadius= flag to work with other TechnoTypes than BuildingTypes.
+* Infantries and Units would then be able to detect anything nearby.
 
 ### Suggestions / Notes
-* This needs to be filled by a supporter/drafter of this specification.
+* Units should be able to delete the detection ring before moving and create a new one after moving.
+* Leaving the detection ring alone when moving may cause problems, especially similar problems with implementing mobile gap generators.
+* Airfield-bound Aircraft would obviously not work with this flag.
 
 ## See also
 * [Original request](http://bugs.renegadeprojects.com/view.php?id=1276) by Drogan/drogan
