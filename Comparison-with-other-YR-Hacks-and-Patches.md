@@ -3,6 +3,7 @@ This page can be used to list and explain the differences between Ares and other
 
 ## NPatch
 ### Differences in similar Features
+* Global: Most differences in similar features are related to coding, how the tags work, named etc.
 * EMP and Iron Curtain for warheeads: NPatch uses the _Damage_= tag to control how long the affected unit will stay affected. Ares use new tags and not the damage tag to control this, allowing units to damage and use EMP/Iron Curtain at the same time. Ares can also use negative values which removes the effect. NPatch disallow this.
 * Sides: 
 	- NPatch allow custom EVA voices for new sides while Ares force new sides to use Yuri's EVA
