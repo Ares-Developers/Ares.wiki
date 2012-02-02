@@ -23,12 +23,23 @@ The Russians would have to capture a NAWEAP owned by Confederation to aquire BTN
 
 Of course, I'm posting this request as something for eventual far future development because it was not a part of DFD and may be vetted by others. However, I think it would become useful for mods with unique subsides.
 
-## Specification details
-### Goals
-* This needs to be filled by a supporter/drafter of this specification.
+# Finalized Concept:
 
-### Suggestions / Notes
-* This needs to be filled by a supporter/drafter of this specification.
+## The FactoryOwners System
+
+The feature will be coded with three flags.
+
+[TechnoType]FactoryOwners= list of houses whose factories can build this object.
+
+[TechnoType]FactoryOwners.Negated= list of houses whose factories can't build this object.
+
+[Building]FactoryOwners.HaveAllPlans= if this building gets captured, all that house's objects became available to the capturer. This would be a permanent effect for the rest of the game.
+
+All buildings built would have their original owner, which can't be changed. This also means that if Country A gets Country B's stuff, builds a new object, it would say A as factoryowner, even if being tied to having B as prerequisite. This also means that preplaced neutral-owned stuff will have neutral as factoryowner.
+
+HaveAllPlans would be a way to get B's stuff without keeping his buildings.
+
+If FactoryOwners are not set, they gets ignored. Planned default for HaveAllPlans is yes for ConstructionYard=yes ones, no for the rest.
 
 ## See also
 * [Original request](http://bugs.renegadeprojects.com/view.php?id=1308) by Speeder/speederyr
