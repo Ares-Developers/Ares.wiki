@@ -31,7 +31,7 @@ The feature will be coded with three flags.
 
 [TechnoType]FactoryOwners= list of houses whose factories can build this object.
 
-[TechnoType]FactoryOwners.Negated= list of houses whose factories can't build this object.
+[TechnoType]FactoryOwners.Forbidden= list of houses whose factories can't build this object.
 
 [Building]FactoryOwners.HaveAllPlans= if this building gets captured, all that house's objects became available to the capturer. This would be a permanent effect for the rest of the game.
 
