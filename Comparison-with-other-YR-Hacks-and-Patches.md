@@ -48,7 +48,6 @@ This page can be used to list and explain the differences between Ares and other
 
 ### Features missing from Ares
 * Converting VehicleTypes to another via deploy function
-* Ability to force AI respect BuildLimit=.
 * Mind-controlled units sharing a defined percentage of their gained experience with controller.
 * Looping _IsGattling=_ weapon systems.
 * Ability to define up to 5 firing offsets for burst-fire weapons using _AlternateFLHX=_.
