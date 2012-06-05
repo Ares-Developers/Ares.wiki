@@ -44,11 +44,10 @@ This page can be used to list and explain the differences between Ares and other
 * **Damaging/killing occupants inside buildings**: NPatch Extended offers a simplified version of this feature, where Warhead will only either kill one occupant or all of them in one hit. _CellSpread_ is also factored in, which would mean that with larger _CellSpread=_ values, the building is affected multiple times by the same Warhead in one shot. In Ares this feature is much more customizable, with percentage chances and multipliers determining the chance of an occupant being killed.
 * **Warhead ripple effect**: In NPatch Extended the ripple effect radius is always same as the one displayed when using Psychic Dominator. In Ares, the radius can be specified.
 * **OpenTopped=yes vehicles & experience**: In NPatch Extended you have a simple boolean flag on VehicleType, which makes the passengers gain all the experience from kills instead of the vehicle, unless the infantry inside are already at elite stage or have _Trainable=no_ set. Ares offers much larger degree of control over how much experience is shared between the vehicle and passenger and under what circumstances.
-* **Alternate water voxels for VehicleTypes**: In NPatch Extended this feature is based on Siege Chopper _IsSimpleDeployer=yes_ logic, enabling usage of turrets with such vehicles. In Ares, it works more like the same feature in Tiberian Sun, where turrets are not supported.
+* **Alternate water images for VehicleTypes**: In NPatch Extended this feature is based on Siege Chopper _IsSimpleDeployer=yes_ logic, enabling usage of turrets with such voxel vehicles. In Ares, it works more like the same feature in Tiberian Sun, but having both turreted SHP and voxel support.
 
 ### Features missing from Ares
 * Converting VehicleTypes to another via deploy function
-* Mind-controlled units sharing a defined percentage of their gained experience with controller.
 * Looping _IsGattling=_ weapon systems.
 * Ability to define up to 5 firing offsets for burst-fire weapons using _AlternateFLHX=_.
 * Ability to force TechnoType to use their weapon _ROF=_ as a delay between burst-fire weapon shots.
