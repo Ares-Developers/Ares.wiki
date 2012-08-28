@@ -9,6 +9,10 @@ Similar detail level slider, however, exists in the main options screen, accessi
 
 _Image of Detail Level Slider in Skirmish Game Options screen._
 
+## Why?
+
+Why? Because by using the detail level slider, and especially by it being available during a game, modders can use various INI flags to control which animations are displayed on which detail level, and also control the transparency effects of animations. Westwood did not make very good use of the system, but when used right it could be used to help alleviate lag in some cases whilst still retaining an option to use higher amount of visual details in higher detail mode.
+
 ## See also
 * [ModEnc article on visual detail levels] (http://modenc.renegadeprojects.com/Detail_Level_System)
 * [Blueprint at Ares LaunchPad](https://blueprints.launchpad.net/ares/+spec/enable-detail-level-slider-in-game-options)
