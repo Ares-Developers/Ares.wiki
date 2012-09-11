@@ -4,9 +4,9 @@ This specification proposes an extension to the already existing _SW.AITargeting
 
 Currently the specification contains idead for four new AI targeting type values, listed below with their proposed effects.
 
-**heal_infantry** - Fires the superweapon at the largest group of friendly InfantryTypes with their current strength farthest from the maximum.
-**repair_units** - Fires the superweapon at the largest group of friendly VehicleTypes with their current strength farthest from the maximum.
-**repair_buildings** - Fires the superweapon at the largest group of friendly BuildingTypes with their current strength farthest from the maximum.
+**own_infantry** - Fires the superweapon at the largest group of own (friendly?) InfantryTypes with their current strength farthest from the maximum.
+**own_units** - Fires the superweapon at the largest group of own (friendly?) VehicleTypes with their current strength farthest from the maximum.
+**own_buildings** - Fires the superweapon at the largest group of own (friendly?) BuildingTypes with their current strength farthest from the maximum.
 
 All of them should obey RequiresTargets/House. Another possible idea is to use SW.Range for determining how large is the area that can be considered a single group of units. This way using very low values for SW.Range would make AI usually just target a single object. Core idea is there, implementation is up in the air.
 
