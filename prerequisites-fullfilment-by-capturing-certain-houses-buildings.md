@@ -33,13 +33,13 @@ The feature will be coded with three flags.
 
 [TechnoType]FactoryOwners.Forbidden= list of houses whose factories can't build this object.
 
-[Building]FactoryOwners.HaveAllPlans= if this building gets captured, all that house's objects became available to the capturer. This would be a permanent effect for the rest of the game.
+[Building]FactoryOwners.HaveAllPlans= if this building gets captured, all that house's objects became available to the capturer. This would be a permanent effect for the rest of the game. Default value is no.
 
 All buildings built would have their original owner, which can't be changed. This also means that if Country A gets Country B's stuff, builds a new object, it would say A as factoryowner, even if being tied to having B as prerequisite. This also means that preplaced neutral-owned stuff will have neutral as factoryowner.
 
 HaveAllPlans would be a way to get B's stuff without keeping his buildings.
 
-If FactoryOwners are not set, they gets ignored. Planned default for HaveAllPlans is yes for ConstructionYard=yes ones, no for the rest.
+If FactoryOwners are not set, they are ignored. AI ignores FactoryOwners on buildings, but not on units.
 
 ## See also
 * [Original request](http://bugs.renegadeprojects.com/view.php?id=1308) by Speeder/speederyr
