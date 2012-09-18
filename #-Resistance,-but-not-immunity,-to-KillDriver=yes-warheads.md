@@ -7,7 +7,7 @@ Currently, we have only two options how when using KillDriver=yes warheads on un
 ## Specification details
 ### Goals
 * Possibility to specify how hard it is to get the unit's driver killed.
-* Possibility to still have the current KillDriver=yes behavior on warheads the user sees appropriate.
+* Possibility to still have the current KillDriver=yes behavior on those warheads the user sees appropriate.
 
 ### Suggestions / Notes
 * The value that specifies how hard it is to kill the driver could be either a percentage of the unit's strength under which the driver will be always killed by the kill-driver warhead (like: strength drops down to 25% and KillDriver=yes weapon can now kill the driver), or a threshold value of damage that needs to be dealt to the unit (like: deal 100 damage to the vehicle with a KillDriver=yes weapon, and the driver dies). Either of those behaviors, no need for both.
