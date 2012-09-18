@@ -1,5 +1,5 @@
 # Resistance, but not immunity, to KillDriver=yes warheads
-This specification aims to improve the Killing Drivers feature, and possibility to further specify unit resistance to driver killing.
+This specification to add a possibility to further specify unit resistance to driver killing, and thus, improve the Killing Drivers feature.
 
 ## Original Request
 Currently, we have only two options how when using KillDriver=yes warheads on units: either make the units completely immune to it, or fully resistant. While not a bad thing on its own, the problem arises when someone wants to add a unit with KillDriver=yes warhead, but wants to make the heaviest units (such as Apocalypse tank or MCVs) not completely resistant to having their drivers killed, only harder to have such thing to happen.
