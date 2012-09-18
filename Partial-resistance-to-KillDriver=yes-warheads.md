@@ -1,4 +1,4 @@
-# Resistance, but not immunity, to KillDriver=yes warheads
+# Partial resistance to KillDriver=yes warheads
 This specification to add a possibility to further specify unit resistance to driver killing, and thus, improve the Killing Drivers feature.
 
 ## Request
