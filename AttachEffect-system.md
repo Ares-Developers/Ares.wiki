@@ -6,7 +6,7 @@ This page was written as a step-in documentation until the system doesn't hit tr
 
 ## Specification
 
-The attachEffect system was designed as a spiritual successor to NPatch's Upgrade logic, but unlike that one, it was aimed to not be limited only to superweapons. AttachEffect tags can be applied to both the Big Four and Warheads, unless stated otherwise.
+The AttachEffect system was designed as a spiritual successor to NPatch's Upgrade logic, but unlike that one, it was aimed to not be limited only to superweapons. AttachEffect tags can be applied to both the Big Four and Warheads, unless stated otherwise.
 
 AttachEffect tags are the following:
 
