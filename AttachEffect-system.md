@@ -25,6 +25,8 @@ _NB: this animation gets hardcoded (ignoring LoopCount value) to endlessly loop 
 
 **AttachEffect.FirepowerMultiplier** - float, defaults to 1: multiplier to firepower while the AttachEffect lasts
 
-**AttachEffect.Cloakable** - boolean, defaults to false: specifies if the affected unit should be cloakable while the effect lasts. _NB: self-stealthing via unit's own weapon should be tested with 12.288.1071 build._
+**AttachEffect.Cloakable** - boolean, defaults to false: specifies if the affected unit should be cloakable while the effect lasts.
 
 **AttachEffect.Delay** - integer, only gets read in TechnoType: defines how many frames should pass between a recreation of the AttachEffect of the unit itself.
+
+AttachEffect behave exactlylike IvanBombs, their state doesn't change while in a transport, while under a temporal effect and so on.
