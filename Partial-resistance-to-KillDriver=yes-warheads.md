@@ -14,5 +14,11 @@ Currently, we have only two options how when using KillDriver=yes warheads on un
 * The boolean variable of ProtectedDriver= could be modified into an integer or float value that specifies the resistance to the KillDriver=yes weapons. If a percentage value, then 100% would have the same behavior as current "yes". If a threshold for the KillDriver weapon, then -1 would be an equivalent of current "yes". ProtectedDriver=0 or 0% would mean no threshold/protection, and would be equivalent of current boolean "no".
 * A warhead could have an additional tag, like KillDriver.AbsoluteKiller=yes, to ignore the percentage or threshold resistance to KillDriver=yes the unit has, thus, always killing the driver as long as the vehicle doesn't have ProtectedDriver=yes, just like the logic works currently. This, or KillDriver= tag could accept an additional, third value, making it "no" for no driver-killing, "yes" for instantly killing the driver (as long as the unit doesn't have ProtectedDriver=yes), and an in-between value, to specify that the warhead fully respects the unit's resistance to driver-killing.
 
+***
+### Implemented:
+
+# Warhead->KillDriver.KillBelowPercent
+specifies the percentage of the target's stregth, if the target has a lower percentage, the driver is killed. Part of the gd03 branch.
+
 ## See also
 * [Current logic behavior](http://ares-developers.github.com/Ares-docs/new/killingdrivers.html)
