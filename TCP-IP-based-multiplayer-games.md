@@ -20,4 +20,4 @@ While this is an independent request, a similar suggestion was made on the old t
 * Might be a good moment to also rethink/redo the synchroneity check. (Might even be necessary.)
 
 ## See also
-* [Blueprint meta-data at LaunchPad](https://blueprints.launchpad.net/ares/+spec/to-be-filled)
+* [Blueprint meta-data at LaunchPad](https://blueprints.launchpad.net/ares/+spec/tcp-ip-based-multiplayer-games)
