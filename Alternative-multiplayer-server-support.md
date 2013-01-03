@@ -56,4 +56,4 @@ Cons:
  * More technical, primitive
 
 ## See also
-* [Blueprint meta-data at LaunchPad](https://blueprints.launchpad.net/ares/+spec/to-be-filled)
+* [Blueprint meta-data at LaunchPad](https://blueprints.launchpad.net/ares/+spec/alternative-multiplayer-server-support)
