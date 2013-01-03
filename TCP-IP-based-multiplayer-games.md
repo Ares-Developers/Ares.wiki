@@ -14,7 +14,7 @@ While this is an independent request, a similar suggestion was made on the old t
 ### Suggestions / Notes
 * WOL/XWIS works. So there must be some kind of TCP/IP interaction code in the game already, or at least wrapper functions over DX methods.
 * If all else fails, custom TCP/IP code with a library would do the trick, though that potentially expands Ares's requirements and setup size/complexity. Libs like [Boost.Asio] (http://www.boost.org/libs/asio/) could be statically linked to avoid that, if the licenses are compatible.
-* Should be flexible enough to work with a [new matchmaking service] (#to-be-filled).
+* Should be flexible enough to work with a [new matchmaking service] (https://github.com/Ares-Developers/Ares/wiki/Alternative-multiplayer-server-support).
 * This will require a lot of tests to make sure it's stable.
 * Should be settable through ra2md.ini-flag (UseTCP=true or something).
 * Might be a good moment to also rethink/redo the synchroneity check. (Might even be necessary.)
