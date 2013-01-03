@@ -18,6 +18,7 @@ While this is an independent request, a similar suggestion was made on the old t
 * This will require a lot of tests to make sure it's stable.
 * Should be settable through ra2md.ini-flag (UseTCP=true or something).
 * Might be a good moment to also rethink/redo the synchroneity check. (Might even be necessary.)
+* Graion brought up that the game might be running on UDP instead. Which of the two to choose will depend on what's in place already.
 
 ## See also
 * [Blueprint meta-data at LaunchPad](https://blueprints.launchpad.net/ares/+spec/tcp-ip-based-multiplayer-games)
