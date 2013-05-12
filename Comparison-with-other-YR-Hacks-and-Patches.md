@@ -36,7 +36,6 @@ This page can be used to list and explain the differences between Ares and other
 
 ### Bugfixes present in NPatch, but not in Ares
 * Global variables work with save files.
-* _[Radiation] -> RadColor=_ red & blue color values no longer hardcoded on snow theatre maps.
 
 ## NPatch Extended
 **Note: Almost everything detailed above in 'NPatch' section still applies here as well.**
@@ -47,7 +46,6 @@ This page can be used to list and explain the differences between Ares and other
 
 ### Features missing from Ares
 * Converting VehicleTypes to another via deploy function
-* Looping _IsGattling=_ weapon systems.
 * Ability to define up to 5 firing offsets for burst-fire weapons using _AlternateFLHX=_.
 * Ability to force TechnoType to use their weapon _ROF=_ as a delay between burst-fire weapon shots.
 * Warhead screen shake effect can be limited to the visible portion of screen instead of the whole map.
