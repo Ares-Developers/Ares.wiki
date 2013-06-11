@@ -27,7 +27,7 @@ Example INI coding:
 Type=ParaDrop
 ParaDrop.Count=2
 
-ParaDrop.Plane2.Types= GHOST
+ParaDrop.Plane2.Types=GHOST
 ParaDrop.Plane2.Num=5
 ParaDrop.Plane2.Water=yes
 
