@@ -27,12 +27,12 @@ Example INI coding:
 Type=ParaDrop
 ParaDrop.Count=2
 
-ParaDrop.Plane2.Types=GHOST
-ParaDrop.Plane2.Num=5
-ParaDrop.Plane2.Water=yes
+ParaDrop.Types=GHOST
+ParaDrop.Num=5
+ParaDrop.Water=yes
 
 ParaDrop.Plane3.Types=GGI
-ParaDrop.Plane3.Num=6
+ParaDrop.Plane2.Num=6
 ----
 It will turn out that the first plane brings 5 GHOST (including water), the second 6 GGI (only on the ground).
 
