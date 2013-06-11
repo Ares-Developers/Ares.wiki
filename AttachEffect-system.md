@@ -19,6 +19,8 @@ _NB: this animation gets hardcoded (ignoring LoopCount value) to endlessly loop 
 
 **AttachEffect.AnimResetOnReapply** - boolean, defaults to false: If this type of AttachEffect is not stackable, this flag resets the animation on every time of reapplying.
 
+**AttachEffect.TemporalHidesAnim* - boolean, defaults to false: If TechnoType with this type of AttachEffect applied on it is affected by warhead with Temporal=yes and this flag is set to true, the animation is removed until the TechnoType is freed from the effect of the warhead.
+
 **AttachEffect.SpeedMultiplier** - float, defaults to 1: multiplier to speed while the AttachEffect lasts
 
 **AttachEffect.ArmorMultiplier** - float, defaults to 1: multiplier to armor while the AttachEffect lasts
