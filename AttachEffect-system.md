@@ -21,6 +21,8 @@ _NB: this animation gets hardcoded (ignoring LoopCount value) to endlessly loop 
 
 **AttachEffect.TemporalHidesAnim** - boolean, defaults to false: If TechnoType with this type of AttachEffect applied on it is affected by warhead with Temporal=yes and this flag is set to true, the animation is removed until the TechnoType is freed from the effect of the warhead.
 
+_NB: AttachEffect.TemporalHidesAnim is not yet implemented._
+
 **AttachEffect.SpeedMultiplier** - float, defaults to 1: multiplier to speed while the AttachEffect lasts
 
 **AttachEffect.ArmorMultiplier** - float, defaults to 1: multiplier to armor while the AttachEffect lasts
@@ -31,4 +33,4 @@ _NB: this animation gets hardcoded (ignoring LoopCount value) to endlessly loop 
 
 **AttachEffect.Delay** - integer, only gets read in TechnoType: defines how many frames should pass between a recreation of the AttachEffect of the unit itself.
 
-AttachEffect behave exactlylike IvanBombs, their state doesn't change while in a transport, while under a temporal effect and so on.
+AttachEffect behave exactly like IvanBombs, their state doesn't change while in a transport, while under a temporal effect and so on.
