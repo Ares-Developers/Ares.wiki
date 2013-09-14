@@ -6,7 +6,6 @@ This page can be used to list and explain the differences between Ares and other
 * **General**: Most differences in similar features are related to coding, how the tags work, how they are named etc.
 * **EMP and Iron Curtain for Warheads**: NPatch uses the _Damage_= tag to control how long the affected unit will stay affected. Ares use new tags and not the damage tag to control this, allowing units to damage and use EMP/Iron Curtain at the same time. Also possibly for this reason, Ares EMP & Iron Curtain Warhead logic does not work with animation Warheads, whereas in NPatch they do. Ares can also use negative values which removes the effect. Such feature does not exist in NPatch.
 * **Sides**: 
-	- NPatch allows custom EVA voices for new sides, while Ares forces new sides to use third side EVA.
  	- Ares uses no hardcoded filenames for various country-related graphics (flags etc.) while NPatch does.
  	- NPatch only allows one additional side (NPatch Special Edition) or three additional sides (NPatch Autumn Edition, according to documentation). Ares allows one to add 16 fully working sides.
 * **Custom armor types**: Ares custom armor feature is much flexible and easier to use than NPatch equivalent, as it allows _Verses=_ values to default to those of an another armor type, custom or not. Custom armor types can also work as an substitute to NPatch Immunity logic in most cases.
@@ -18,7 +17,6 @@ This page can be used to list and explain the differences between Ares and other
 * DropPod Factory (unit is delivered by drop pod).
 * Paradrop Factory (unit is delivered by paradrop).
 * Non-VTOL Aircraft.
-* Command line switch to output list of missing string table entries.
 * Custom crew for specific buildings.
 * Custom Radiation types.
 * Bounty.
@@ -57,7 +55,6 @@ This page can be used to list and explain the differences between Ares and other
 * Ability to force AI to build N instances of a BuildingType instead of just one.
 * Ability to specify separate _ROT=_ value for VehicleType turrets.
 * Customizable _Airburst=yes_ weapon _Cluster=_ amount.
-* Non-crashable AircraftTypes.
 
 ### Bugfixes present in NPatch Extended, but not in Ares
 * Issuing stop command to an unit with a weapon that has _Burst=_ value greater than 1 during firing no longer resets the burst counter.
