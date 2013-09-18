@@ -14,7 +14,7 @@ Bounty tags are the following:
 
 **[TechnoType or Country]->Bounty.Modifier** - double, defaults to 0 at Country : multiplier of the enemy victim's Cost/Damage which should be granted as bounty.
 
-**[TechnoType or Country]->Bounty.FriendlyModifier** - double, defaults to 0 at Country : multiplier of the friendly victim's Cost/Damage which should be granted as bounty.
+**[TechnoType or Country]->Bounty.FriendlyModifier** - double, defaults to 0 at Country : multiplier of the friendly victim's Cost/Damage which should be taken away as bounty.
 
 **[TechnoType or Country]->Bounty.Message** - bool, defaults to false at Country : If set, the granted money will be written out above the unit as a FlyingString.
 
