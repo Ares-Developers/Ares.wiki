@@ -38,9 +38,9 @@ GiveMoney tags are the following:
 
 _NB: Actual value is summed by these two flags._
 
-**[TechnoType]->GiveMoney.Message** - bool, defaults to true : If set, the granted money will be written out above the unit as a FlyingString.
+**[Weapon]->GiveMoney.Message** - bool, defaults to true : If set, the granted money will be written out above the unit as a FlyingString.
 
-**[TechnoType]->GiveMoney.AddExperience** - bool, defaults to false : If set, the granted money will be considered as experience towards the firer (like if the firer just killed a unit worthed the amount given).
+**[Weapon]->GiveMoney.AddExperience** - bool, defaults to false : If set, the granted money will be considered as experience towards the firer (like if the firer just killed a unit worthed the amount given).
 
 ***
 
