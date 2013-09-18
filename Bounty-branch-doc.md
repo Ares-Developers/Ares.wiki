@@ -12,15 +12,15 @@ Bounty tags are the following:
 
 **[TechnoType or Country]->Bounty.Pillager** - bool, defaults to false at Country : If set, the unit will grant money for the Damage it delivered and not when it destroys a unit.
 
-**[TechnoType]->Bounty.Modifier** - double, defaults to 0 at Country : multiplier of the enemy victim's Cost/Damage which should be granted as bounty.
+**[TechnoType or Country]->Bounty.Modifier** - double, defaults to 0 at Country : multiplier of the enemy victim's Cost/Damage which should be granted as bounty.
 
-**[TechnoType]->Bounty.FriendlyModifier** - double, defaults to 0 at Country : multiplier of the friendly victim's Cost/Damage which should be granted as bounty.
+**[TechnoType or Country]->Bounty.FriendlyModifier** - double, defaults to 0 at Country : multiplier of the friendly victim's Cost/Damage which should be granted as bounty.
 
-**[TechnoType]->Bounty.Message** - bool, defaults to false at Country : If set, the granted money will be written out above the unit as a FlyingString.
+**[TechnoType or Country]->Bounty.Message** - bool, defaults to false at Country : If set, the granted money will be written out above the unit as a FlyingString.
 
-**[TechnoType]->Bounty.CostMultiplier** - double, defaults to 1 at Country : multiplier of the victim's Cost which should be granted as bounty.
+**[TechnoType or Country]->Bounty.CostMultiplier** - double, defaults to 1 at Country : multiplier of the victim's Cost which should be granted as bounty.
 
-**[TechnoType]->Bounty.PillageMultiplier** - double, defaults to 1 at Country : multiplier of victim's cost to gain as pillage when damaged (damage dealt * this modifier).
+**[TechnoType or Country]->Bounty.PillageMultiplier** - double, defaults to 1 at Country : multiplier of victim's cost to gain as pillage when damaged (damage dealt * this modifier).
 
 Keep in mind that Bounty and Pillage uses the same tags at attacker-side. If TechnoType flags are not specified, they'll fall back to their Country equivalents.
 
