@@ -4,6 +4,16 @@ This page was written as a step-in documentation until the system doesn't hit tr
 
 ***
 
+## Changes after Ares 0.4
+
+Added:
+
+**AttachEffect.ForceDecloak** - boolean, defaults to false: if set, unit will be forced to decloak when the AE gets applied (useful for nondamaging anim-based AttachEffects).
+
+**AttachEffect.DiscardOnEntry** - boolean, defaults to false: if set, the AttachEffect will be removed when the unit is removed from map (entering a building or another unit). Otherwise it'll work like the footnote of this page.
+
+***
+
 ## Specification
 
 The AttachEffect system was designed as a spiritual successor to NPatch's Upgrade logic, but unlike that one, it was aimed to not be limited only to superweapons. AttachEffect tags can be applied to both the Big Four and Warheads, unless stated otherwise.
