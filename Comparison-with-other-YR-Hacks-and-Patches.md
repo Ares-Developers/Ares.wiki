@@ -18,7 +18,6 @@ This page can be used to list and explain the differences between Ares and other
 * DropPod Factory (unit is delivered by drop pod).
 * Paradrop Factory (unit is delivered by paradrop).
 * Non-VTOL Aircraft.
-* Custom crew for specific buildings.
 * Custom Radiation types.
 * Bounty.
 * Unit upgrade morphing with veterancy.
@@ -51,7 +50,6 @@ This page can be used to list and explain the differences between Ares and other
 * Ability for certain Warheads to prevent triggering InfantryType _DeathWeapon=_.
 * Custom scatter radius for _Inaccurate=yes_ projectiles.
 * Ability to prevent Warheads with high _CellSpread=_ values from affecting airborne targets.
-* Can define cloak/uncloak sound events on per TechnoType basis for _Cloakable=yes_.
 * Ability to force AI to build N instances of a BuildingType instead of just one.
 * Ability to specify separate _ROT=_ value for VehicleType turrets.
 * Customizable _Airburst=yes_ weapon _Cluster=_ amount.
