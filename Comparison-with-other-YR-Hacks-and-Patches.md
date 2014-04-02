@@ -56,4 +56,3 @@ This page can be used to list and explain the differences between Ares and other
 
 ### Bugfixes present in NPatch Extended, but not in Ares
 * Issuing stop command to an unit with a weapon that has _Burst=_ value greater than 1 during firing no longer resets the burst counter.
-* Units are no longer immune to damage while being repaired at shipyards.
