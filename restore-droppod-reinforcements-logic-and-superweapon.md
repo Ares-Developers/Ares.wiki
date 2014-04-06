@@ -17,13 +17,19 @@ This re-implements the Drop Pod SW (Type=DropPod) known from Firestorm. Firestor
 
 Global tags:
 [General]DropPodTypes= (list of TechnoTypes): The types to chose from. Each type has an equal chance of being selected. You can add types more than once. Only infantry is supported.
+
 [General]DropPodMinimum= (integer): The minimum number of Drop Pods being generated. Defaults to 0.
+
 [General]DropPodMaximum= (integer): The maximum number of Drop Pods being generated. Defaults to 0.
 
 SW specific tags:
+
 [SuperWeapon]DropPod.Types= (list of TechnoTypes): The types to chose from. Each type has an equal chance of being selected. You can add types more than once. Only infantry is supported. Defaults to [General]DropPodTypes.
+
 [SuperWeapon]DropPod.Minimum= (integer): The minimum number of Drop Pods being generated. Defaults to [General]DropPodMinimum.
+
 [SuperWeapon]DropPod.Maximum= (integer): The maximum number of Drop Pods being generated. Defaults to [General]DropPodMaximum.
+
 [SuperWeapon]DropPod.Veterancy= (float): The veterancy level the units will start at. Values between 0 and [General]VeteranCap are valid. Defaults to 2.0 (elite).
 
 ## See also
