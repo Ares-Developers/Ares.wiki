@@ -13,10 +13,14 @@ Unless someone has an idea for a workaround, I'd like to request a new tag for b
 
 ## Specification details
 ### Goals
-* This needs to be filled by a supporter/drafter of this specification.
+* Uncoupling Firestorm.Wall passable behavior from the Firestorm feature
+* Replacement for Tiberian Sun's IsLimpetMine
 
 ### Suggestions / Notes
 * This needs to be filled by a supporter/drafter of this specification.
+
+### Implementation
+[BuildingType]IsPassable= (boolean, defaults to no): Whether the cells the building occupies can still be entered or stood on by vehicles and infantry.
 
 ## See also
 * [Original request](http://bugs.renegadeprojects.com/view.php?id=1549) by Speeder/speederyr
