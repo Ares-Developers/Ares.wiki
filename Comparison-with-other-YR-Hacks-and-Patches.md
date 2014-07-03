@@ -26,9 +26,7 @@ This page can be used to list and explain the differences between Ares and other
 * TechLevel slider.
 * Toggle Power can replace click-repair.
 * Super weapons: 
- * DropPod
  * EMPulseCannon
- * Hunterseeker
  * SpySat
 
 ### Bugfixes present in NPatch, but not in Ares
@@ -40,6 +38,7 @@ This page can be used to list and explain the differences between Ares and other
 * **Damaging/killing occupants inside buildings**: NPatch Extended offers a simplified version of this feature, where Warhead will only either kill one occupant or all of them in one hit. _CellSpread_ is also factored in, which would mean that with larger _CellSpread=_ values, the building is affected multiple times by the same Warhead in one shot. In Ares this feature is much more customizable, with percentage chances and multipliers determining the chance of an occupant being killed.
 * **Warhead ripple effect**: In NPatch Extended the ripple effect radius is always same as the one displayed when using Psychic Dominator. In Ares, the radius can be specified.
 * **OpenTopped=yes vehicles & experience**: In NPatch Extended you have a simple boolean flag on VehicleType, which makes the passengers gain all the experience from kills instead of the vehicle, unless the infantry inside are already at elite stage or have _Trainable=no_ set. Ares offers much larger degree of control over how much experience is shared between the vehicle and passenger and under what circumstances.
+* **Airburst logic**: In NPatch Extended the _Cluster=_ tag controls how many _AirburstWeapon=_ clusters the logic should create over a 3x3 area. In Ares, the spread can be customized, and each cell will be hit by one cluster.
 
 ### Features missing from Ares
 * Converting VehicleTypes to another via deploy function
@@ -48,11 +47,9 @@ This page can be used to list and explain the differences between Ares and other
 * Warhead screen shake effect can be limited to the visible portion of screen instead of the whole map.
 * Screen shake effects that only apply when weapon is fired, limited to the visible portion of screen and can be used together with the normal Warhead shake effect.
 * Ability for certain Warheads to prevent triggering InfantryType _DeathWeapon=_.
-* Custom scatter radius for _Inaccurate=yes_ projectiles.
 * Ability to prevent Warheads with high _CellSpread=_ values from affecting airborne targets.
 * Ability to force AI to build N instances of a BuildingType instead of just one.
 * Ability to specify separate _ROT=_ value for VehicleType turrets.
-* Customizable _Airburst=yes_ weapon _Cluster=_ amount.
 
 ### Bugfixes present in NPatch Extended, but not in Ares
 * Issuing stop command to an unit with a weapon that has _Burst=_ value greater than 1 during firing no longer resets the burst counter.
