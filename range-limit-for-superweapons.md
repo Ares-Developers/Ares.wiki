@@ -27,6 +27,13 @@ UnitDelivery
 ### Suggestions / Notes
 * This needs to be filled by a supporter/drafter of this specification.
 
+## Implementation
+Implemented as two tags, for maximum and minimum range. This is per firing building, meaning if a building cannot fire close itself, but another building can fire there (honoring minimum and maximum range), the target is allowed.
+
+**[SuperWeapon]SW.RangeMaximum= (double, defaults to -1.0)**: The maximum range around each SW-firing building. Negative values mean SW-dependent default, which usually is infinite range.
+
+**[SuperWeapon]SW.RangeMinimum= (double, defaults to -1.0)**: The minimum range around each SW-firing building. Negative values mean SW-dependent default, which usually is no range check.
+
 ## See also
 * [Original request](http://bugs.renegadeprojects.com/view.php?id=1409) by YR M0ddEr/yr-m0dder
 * [Imported request at LaunchPad](https://bugs.launchpad.net/ares/+bug/range-limit-for-superweapons)
