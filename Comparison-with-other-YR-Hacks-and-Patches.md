@@ -12,6 +12,8 @@ This page can be used to list and explain the differences between Ares and other
 * **Prerequisite lists**: In NPatch, you can have maximum of three different prerequisite lists available for a TechnoTypes. Ares supports practically infinite amount of such lists on a single TechnoType.
 * **Customizable laser thickness**: _LaserThickness_ in Ares is very limited and does not allow lasers thicker than the Prism Tower 'big' laser. In NPatch can you extend the thickness as thick as you like, altough the laser drawing code hasn't been improved and bigger lasers look 'flat'.
 * **Upgrade SW**: The Upgrade SW  was a separate SW type in NPatch while it's a GenericWarhead SW with a permanent (AttachEffect.Duration=-1) AttachEffect on it's Warhead in Ares.
+* **Toggle Power**: In NPatch, TogglePower could replace the UI's repair button in the sidebar. In Ares, Toggle Power is available as keyboard command and cannot replace the repair button.
+
 
 ### Features missing from Ares
 * Chrono Factory (unit is delivered by Chronoshift).
@@ -24,9 +26,7 @@ This page can be used to list and explain the differences between Ares and other
 * Custom weapon cursors.
 * Bespoke Main Menu.
 * TechLevel slider.
-* Toggle Power can replace click-repair.
 * Super weapons: 
- * EMPulseCannon
  * SpySat
 
 ### Bugfixes present in NPatch, but not in Ares
