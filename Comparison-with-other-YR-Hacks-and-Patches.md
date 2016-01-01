@@ -46,7 +46,6 @@ This page can be used to list and explain the differences between Ares and other
 * Ability to force TechnoType to use their weapon _ROF=_ as a delay between burst-fire weapon shots.
 * Warhead screen shake effect can be limited to the visible portion of screen instead of the whole map.
 * Screen shake effects that only apply when weapon is fired, limited to the visible portion of screen and can be used together with the normal Warhead shake effect.
-* Ability for certain Warheads to prevent triggering InfantryType _DeathWeapon=_.
 * Ability to prevent Warheads with high _CellSpread=_ values from affecting airborne targets.
 * Ability to force AI to build N instances of a BuildingType instead of just one.
 * Ability to specify separate _ROT=_ value for VehicleType turrets.
