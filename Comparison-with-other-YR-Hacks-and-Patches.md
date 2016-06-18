@@ -21,7 +21,6 @@ This page can be used to list and explain the differences between Ares and other
 * Paradrop Factory (unit is delivered by paradrop).
 * Non-VTOL Aircraft.
 * Custom Radiation types.
-* Bounty.
 * Unit upgrade morphing with veterancy.
 * Custom weapon cursors.
 * Bespoke Main Menu.
